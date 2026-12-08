@@ -1,0 +1,25 @@
+\begin{tabular}{@{}p{0.07\linewidth}p{0.1\linewidth}p{0.36\linewidth}p{0.15\linewidth}p{0.22\linewidth}@{}}
+\toprule
+Label & Category & Condition (full load and 400\,V unless stated) & Timing & Purpose \\
+\midrule
+N25 & nominal & 400 V input, 25 \% resistive load, 21 V reference & steady & steady regulation, light load \\
+N50 & nominal & 400 V input, 50 \% resistive load & steady & steady regulation, half load \\
+N100 & nominal & 400 V input, 100 \% resistive load (240 W, 1.8375 $\Omega$) & steady & steady regulation, full load \\
+REF & reference & reference 20 $\to$ 21 $\to$ 22 V, full load & changes at 2.1 and 4.2 ms & reference tracking \\
+VDIP & line & input 400 $\to$ 320 $\to$ 400 V, full load & changes at 2.1 and 4.2 ms & line-dip rejection \\
+VSWELL & line & input 400 $\to$ 420 $\to$ 400 V, full load & changes at 2.1 and 4.2 ms & line-swell rejection \\
+V320 & line & input held at 320 V, full load & steady & low-line steady operation \\
+V420 & line & input held at 420 V, full load & steady & high-line steady operation \\
+VRIP & line & 400 V input with 10 V, 100 Hz sinusoidal ripple, full load & periodic & input-ripple rejection \\
+LUP & load & resistive load 1 $\to$ 100 \% & change at 2.4 ms & large load increase \\
+LDN & load & resistive load 100 $\to$ 1 \% & change at 2.4 ms & large load decrease \\
+LSTAIR & load & resistive load 10 $\to$ 50 $\to$ 100 \% & changes at 2.1 and 4.2 ms & staged load increase \\
+CPL & load$^{\dagger}$ & constant-power load 25 $\to$ 75 \% (60 $\to$ 180 W) & change at 2.4 ms & constant-power load step \\
+CLC & component & $L_r$ +10 \%, $C_r$ -10 \%, full load & steady & tank-component drift \\
+CLMC & component & $L_m$ -10 \%, $C_o$ -15 \%, full load & steady & magnetizing/filter drift \\
+CRES & component & $r_{ESR}$ $\times$2, $r_{Lr}$ $\times$1.5, full load & steady & loss-resistance drift \\
+SENS & sensing & 50 mV Gaussian noise, 12-bit ADC on [0, 40] V, two-interval delay, full load & steady & noisy, quantised, delayed feedback \\
+START & start-up & all states zero at $t=0$, 400 V, full load & steady & start-up from rest \\
+HOC & held-out$^{\dagger}$ & 320 V input, 110 \% load, $C_o$ -30 \%, $C_r$ -20 \%, $L_r$ +20 \% & steady & combined line, load and component stress \\
+\bottomrule
+\end{tabular}

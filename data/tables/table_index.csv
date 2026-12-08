@@ -1,0 +1,11 @@
+﻿file,content,units
+tab_parameters.tex,LLC circuit and controller parameters,H; F; ohm; V; A; Hz or kHz; s; dimensionless ratios
+tab_reward.tex,Reward terms weights and normalizations,Dimensionless penalties and weights; V; A; Hz or kHz
+tab_scenarios.tex,Evaluation cases operating changes and timing,V; ohm; W; s or ms; percent
+tab_comparators.tex,Controller definitions and comparator settings,V; A; Hz or kHz; s; controller-specific gain units
+tab_operating_points.tex,Operating-point voltage frequency and current,V; kHz; A
+tab_representative.tex,Representative-case controller metrics,V; A; kHz; episode count
+tab_per_scenario.tex,Scenario-level RMSE and paired summaries,V; episode count
+tab_paired.tex,Matched-episode differences and interval summaries,V; mV s; A; kHz; counts and fractions
+tab_pooled.tex,Pooled and seed-level episode summaries,V; A; counts and fractions
+tab_training.tex,Training and evaluation summary by scenario,mV; mV s; V; A; episode count

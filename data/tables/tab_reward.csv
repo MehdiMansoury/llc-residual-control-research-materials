@@ -1,0 +1,10 @@
+﻿Term,Normalised penalty phi _i,w_i,Normalisation / evaluation,Intended effect
+Voltage error,-(e_k/0.5)^2,1,e_k=r_k-v_o(t_k+1) at end of interval; 0.5 V tolerance,tracking
+Overshoot,-((v_pk-r_k)^+/V_\delta)^2,1,V_\delta=5 V; interval peak,limit overshoot
+Ripple,-((v_pk-v_mn)/(0.05V_ref))^2,0.3,interval peak-to-peak; 1.05 V tolerance,smooth output
+RMS current,-(I_rms/I_max)^2,0.1,I_max=30 A; interval RMS of i_Lr,conduction stress
+Peak current,-(I_pk/I_max)^2,0.1,interval peak of |i_Lr|,current margin
+Frequency slew,"-(|f_s,k-f_s,k-1|/Delta _s)^2",0.05,Delta _s=25 kHz per interval,actuator movement
+Action rate,-(tilde  a_k-tilde  a_k-1)^2,1,applied residual tilde  a_k,residual smoothness
+Shield use,-1_shield,0.2,indicator per interval,discourage unsafe proposals
+Failure,-1_fail,100,terminal indicator; episode ends,avoid limit violations

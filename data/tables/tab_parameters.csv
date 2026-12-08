@@ -1,0 +1,16 @@
+﻿Symbol,Value,Provenance
+L_r,42.2 µH,project configuration; same in both simulators
+C_r,15.01 nF,project configuration; same in both simulators
+L_m,253.2 µH,project configuration; same in both simulators
+C_o,2240 µF,project configuration; same in both simulators
+r_Lr; r_Lm,15 mohm; 0,configured; r_Lm not modelled in training simulator
+r_ESR,5 mohm,configured
+V_d,0.7 V,configured diode forward drop
+V_in (nominal),400 V,configured
+V_ref,21 V,configured
+P_max,240 W (R=1.8375 ohm),configured full load
+n,10; 9.522,"10: design value (assumed); 9.522: inferred, unverified"
+f_n; band,200 kHz; 50--500 kHz,"exploratory, not hardware verified"
+T_s; slew,50 µs; 5 x 10^8 Hz/s,configured
+Delta _f,25 kHz,residual scale (policy contract)
+Shield limits,"|i_Lr|<30 A, v_o<30 V",simulation heuristic; not device ratings

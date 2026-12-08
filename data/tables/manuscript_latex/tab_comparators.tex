@@ -1,0 +1,13 @@
+\begin{tabular}{@{}p{0.17\linewidth}p{0.13\linewidth}p{0.42\linewidth}p{0.2\linewidth}@{}}
+\toprule
+Controller & Role & Law and settings & Tested on \\
+\midrule
+MLESO-STSMC, embedded & baseline inside the residual controller & \eqref{eq:eso}--\eqref{eq:w}; $K_n=-8.26\times10^{-5}$\,V/Hz, $L=0.3$, $k_1=0.1$\,V$^{1/2}$, $k_2=50$\,V/s, $w_{max}=2$\,V, $f_{floor}=130$\,kHz; identified on the training simulator & both simulators (inside the residual) \\
+MLESO-STSMC, stand-alone & classical baseline & same law; $K_n=-1.0\times10^{-4}$\,V/Hz, $L=0.3$, $k_1=0.1$\,V$^{1/2}$, $k_2=50$\,V/s, $w_{max}=2$\,V, $f_{floor}=110$\,kHz; re-identified on the evaluation simulator & evaluation simulator \\
+PI-GS & classical comparator & $f_s=f_n+\sigma g(k_pe+k_i\!\int e)$, $e=r-v_o$, $k_p=1800$\,Hz/V, $k_i=45000$\,Hz/(V\,s), $g=\mathrm{clip}\bigl((V_{in}/400)^{-1/2}(i_o/I_{fl})^{1/4},0.65,1.55\bigr)$; $\sigma=-1$ from a $\pm4$\,kHz slope probe & evaluation simulator \\
+NMPC & classical comparator & horizon 8 intervals; model $\ddot y=-a_0(y-V_{ref})-a_1\dot y+b_0u+d$ with $a_0=3.87\times10^{8}$\,s$^{-2}$, $a_1=243$\,s$^{-1}$, $b_0=36.5$\,V/(s$^2$\,Hz), third-order ESO ($\omega_o=3000$\,rad/s); weights $1$, $10^{-10}$, $10^{-10}$, terminal $5$; SLSQP, 25 iterations, tolerance $10^{-7}$; band and slew constraints & evaluation simulator \\
+Open loop & reference & $f_s=f_n=200$\,kHz & evaluation simulator \\
+PI-GS (training) & classical comparator & $3\times3$ $(V_{in},i_o)$ gain table, $k_p$ 700--1800\,Hz/V, $k_i$ 40--110\,kHz/(V\,s) & training simulator \\
+Residual SAC, with and without shield & learned comparator & SAC residual on the training PI-GS with \eqref{eq:residual}; trained for the same 300 episodes per model seed & training simulator only \\
+\bottomrule
+\end{tabular}

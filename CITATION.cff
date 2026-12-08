@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and the archived Zenodo record when using these materials."
+title: "Supporting Research Materials for Switching-Frequency Regulation of an LLC Resonant Converter with a Bounded Model-Based Reinforcement-Learning Residual on an Observer-Based Sliding-Mode Controller"
+version: 1.0.0
+keywords:
+  - LLC resonant converter
+  - switching-frequency regulation
+  - sliding-mode control
+  - model-based reinforcement learning
+  - TD-MPC2
+authors:
+  - family-names: Mansoury
+    given-names: Mahdi
+    affiliation: Faculty of Electrical and Computer Engineering, University of Tabriz, Tabriz, Iran
+    orcid: "https://orcid.org/0009-0008-5032-9484"
+  - family-names: Badamchizadeh
+    given-names: Mohammad Ali
+    affiliation: Faculty of Electrical and Computer Engineering, University of Tabriz, Tabriz, Iran
+    orcid: "https://orcid.org/0000-0002-9999-1152"

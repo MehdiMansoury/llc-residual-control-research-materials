@@ -1,0 +1,15 @@
+\begin{tabular}{@{}p{0.12\linewidth}p{0.26\linewidth}p{0.05\linewidth}p{0.29\linewidth}p{0.15\linewidth}@{}}
+\toprule
+Term & Normalised penalty $\phi_i$ & $w_i$ & Normalisation / evaluation & Intended effect \\
+\midrule
+Voltage error & $-(e_k/0.5)^2$ & 1 & $e_k=r_k-v_o(t_{k+1})$ at end of interval; 0.5\,V tolerance & tracking \\
+Overshoot & $-\bigl((v_{pk}-r_k)^+/V_\delta\bigr)^2$ & 1 & $V_\delta=5$\,V; interval peak & limit overshoot \\
+Ripple & $-\bigl((v_{pk}-v_{mn})/(0.05V_{ref})\bigr)^2$ & 0.3 & interval peak-to-peak; 1.05\,V tolerance & smooth output \\
+RMS current & $-(I_{rms}/I_{max})^2$ & 0.1 & $I_{max}=30$\,A; interval RMS of $i_{Lr}$ & conduction stress \\
+Peak current & $-(I_{pk}/I_{max})^2$ & 0.1 & interval peak of $|i_{Lr}|$ & current margin \\
+Frequency slew & $-\bigl(|f_{s,k}-f_{s,k-1}|/\Delta_s\bigr)^2$ & 0.05 & $\Delta_s=25$\,kHz per interval & actuator movement \\
+Action rate & $-(\tilde a_k-\tilde a_{k-1})^2$ & 1 & applied residual $\tilde a_k$ & residual smoothness \\
+Shield use & $-\mathbf{1}_{\text{shield}}$ & 0.2 & indicator per interval & discourage unsafe proposals \\
+Failure & $-\mathbf{1}_{\text{fail}}$ & 100 & terminal indicator; episode ends & avoid limit violations \\
+\bottomrule
+\end{tabular}

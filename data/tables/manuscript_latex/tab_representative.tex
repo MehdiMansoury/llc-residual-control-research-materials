@@ -1,0 +1,22 @@
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+Cond. & Controller & RMSE & $M_u$ & $M_o$ & $\Delta v_{pp}$ & $I_{Lr,rms}$ & $I_{Lr,pk}$ & TV$_f$ & Settled \\
+ & & (V) & (V) & (V) & (V) & (A) & (A) & (kHz) & (of 20) \\
+\midrule
+N100 & MLESO-STSMC & 0.253 & 1.349 & 0.181 & 0.145 & 1.623 & 5.46 & 65.1 & 20 \\
+ & \textbf{Residual, seed 49} & \textbf{0.070} & \textbf{0.321} & \textbf{0.303} & \textbf{0.214} & \textbf{1.597} & \textbf{4.76} & \textbf{199.9} & \textbf{20} \\
+ & \textbf{Residual, seed 50} & \textbf{0.059} & \textbf{0.275} & \textbf{0.212} & \textbf{0.149} & \textbf{1.570} & \textbf{4.35} & \textbf{109.4} & \textbf{20} \\
+ & \textbf{Residual, seed 51} & \textbf{0.069} & \textbf{0.350} & \textbf{0.087} & \textbf{0.173} & \textbf{1.569} & \textbf{3.77} & \textbf{107.0} & \textbf{20} \\
+ & PI-GS & 1.560 & 1.793 & 0.050 & 0.091 & 1.350 & 2.74 & 11.2 & 0 \\
+ & NMPC & 1.680 & 1.912 & 0.050 & 0.084 & 1.335 & 2.66 & 0.0 & 0 \\
+ & Open loop & 1.680 & 1.906 & 0.050 & 0.084 & 1.333 & 2.65 & 0.0 & 0 \\
+\midrule
+LSTAIR & MLESO-STSMC & 0.152 & 0.495 & 0.154 & 0.228 & 1.149 & 3.04 & 45.3 & 20 \\
+ & \textbf{Residual, seed 49} & \textbf{0.052} & \textbf{0.165} & \textbf{0.159} & \textbf{0.233} & \textbf{1.159} & \textbf{3.19} & \textbf{141.1} & \textbf{20} \\
+ & \textbf{Residual, seed 50} & \textbf{0.045} & \textbf{0.138} & \textbf{0.131} & \textbf{0.155} & \textbf{1.150} & \textbf{2.70} & \textbf{82.2} & \textbf{20} \\
+ & \textbf{Residual, seed 51} & \textbf{0.061} & \textbf{0.184} & \textbf{0.134} & \textbf{0.162} & \textbf{1.150} & \textbf{2.63} & \textbf{104.0} & \textbf{20} \\
+ & PI-GS & 1.287 & 1.690 & 0.120 & 0.115 & 0.982 & 2.45 & 6.7 & 0 \\
+ & NMPC & 1.370 & 1.806 & 0.120 & 0.105 & 0.970 & 2.42 & 0.0 & 0 \\
+ & Open loop & 1.370 & 1.806 & 0.120 & 0.105 & 0.970 & 2.42 & 0.0 & 0 \\
+\bottomrule
+\end{tabular}

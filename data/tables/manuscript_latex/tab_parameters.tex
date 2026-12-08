@@ -1,0 +1,21 @@
+\begin{tabular}{@{}lll@{}}
+\toprule
+Symbol & Value & Provenance \\
+\midrule
+$L_r$ & 42.2\,$\mu$H & project configuration; same in both simulators \\
+$C_r$ & 15.01\,nF & project configuration; same in both simulators \\
+$L_m$ & 253.2\,$\mu$H & project configuration; same in both simulators \\
+$C_o$ & 2240\,$\mu$F & project configuration; same in both simulators \\
+$r_{Lr}$; $r_{Lm}$ & 15\,m$\Omega$; 0 & configured; $r_{Lm}$ not modelled in training simulator \\
+$r_{ESR}$ & 5\,m$\Omega$ & configured \\
+$V_d$ & 0.7\,V & configured diode forward drop \\
+$V_{in}$ (nominal) & 400\,V & configured \\
+$V_{ref}$ & 21\,V & configured \\
+$P_{max}$ & 240\,W ($R=1.8375\,\Omega$) & configured full load \\
+$n$ & 10; 9.522 & 10: design value (assumed); 9.522: inferred, unverified \\
+$f_n$; band & 200\,kHz; 50--500\,kHz & exploratory, not hardware verified \\
+$T_s$; slew & 50\,$\mu$s; $5\times10^{8}$\,Hz/s & configured \\
+$\Delta_f$ & 25\,kHz & residual scale (policy contract) \\
+Shield limits & $|i_{Lr}|<30$\,A, $v_o<30$\,V & simulation heuristic; not device ratings \\
+\bottomrule
+\end{tabular}
