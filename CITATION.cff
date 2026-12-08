@@ -1,7 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite the associated manuscript and the archived Zenodo record when using these materials."
 title: "Supporting Research Materials for Switching-Frequency Regulation of an LLC Resonant Converter with a Bounded Model-Based Reinforcement-Learning Residual on an Observer-Based Sliding-Mode Controller"
-version: 1.0.0
+version: 1.0.1
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24985635
 keywords:
   - LLC resonant converter
   - switching-frequency regulation

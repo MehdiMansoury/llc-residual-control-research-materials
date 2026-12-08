@@ -9,8 +9,10 @@
 | Official submission date | Not yet recorded; enter the date shown in the journal portal confirmation |
 | Manuscript ID | Not yet assigned or recorded; enter it after the journal assigns one |
 | Corresponding author | Mohammad Ali Badamchizadeh |
-| Repository archive DOI | Pending Zenodo publication |
-| Repository version | 1.0.0 (release candidate; not yet archived) |
+| Current Zenodo version DOI | https://doi.org/10.5281/zenodo.24985636 |
+| Concept DOI (all versions) | https://doi.org/10.5281/zenodo.24985635 |
+| Published Zenodo version | 1.0.0, published December 8, 2026 |
+| Next repository version | 1.0.1 (prepared locally; not yet released) |
 
 ## Authors and affiliations
 

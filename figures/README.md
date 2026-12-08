@@ -15,4 +15,4 @@ This directory contains the ten figures referenced by the current manuscript. Ea
 | `fig8_counter_results.png` | Selected scenario comparisons across model seeds |
 | `fig9_training_returns.png` | TD-MPC2 residual training returns |
 
-The matching source-series files, when included, belong in `../data/figure_data/` and should identify the figure, plotted variables, units, operating condition, and aggregation method.
+Figure assets are archived at Zenodo: https://doi.org/10.5281/zenodo.24985635. The tables and their units are documented in `../data/tables/README.md`.
